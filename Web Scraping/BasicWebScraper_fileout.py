@@ -16,7 +16,7 @@ import requests
 import os
 
 #url and filename for output // testing with example.com and [                   ]
-url = "https://example.com" 
+url = ""
 url_filename = re.sub(r"[^\w.-]", "_", url.replace("https://", "").replace("http://", ""))
 
 
